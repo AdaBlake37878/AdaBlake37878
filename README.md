@@ -1,16 +1,18 @@
-## Hi there 👋
+# Greetings, I'm AdaBlake37878
 
-<!--
-**AdaBlake37878/AdaBlake37878** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+AI engineer who is into skateboarding and history
 
-Here are some ideas to get you started:
+> I break things, then fix them. | Game developer | Python & Django | Arabic & Vietnamese speaker 🎨 🔥
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- clean code
+- self-hosting
+- testing
+- 🔭 Currently building a tool that scratches my own itch
+- 🌱 Learning Danish and Ukrainian
+- ⚡ Loves swimming and climbing
+- Enjoys sci-fi movies and home labs
+- Trying to keep the plants alive
+- Native Dutch, conversational English
+- Rust, TypeScript & React, JavaScript, Python, Python & Flask, JavaScript & Node.js
+
+_Feel free to reach out if something here resonates._
